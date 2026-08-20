@@ -1,2 +1,2 @@
 # Aoe-Azerothcore
-Red ring madness, maybe?
+Red ring madness, maybe? Readme in the zip!
